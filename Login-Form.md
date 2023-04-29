@@ -17,10 +17,10 @@ The Login Form feature consists of both server-side and client-side components. 
 
 ## The client-side component includes the following pages/components:
 
-**Pages/SignIn**: Displays the Login page and allows the user to log in to the application.
-**Components/smart/SignInForm**: Displays the form for the user to enter their credentials.
-**Containers/SignIn/SignInBlock**: Used to show the login form on the page
-**Containers/SignIn/SignInPopup**: Displays the login form as the popup
+* **Pages/SignIn**: Displays the Login page and allows the user to log in to the application.
+* **Components/smart/SignInForm**: Displays the form for the user to enter their credentials.
+* **Containers/SignIn/SignInBlock**: Used to show the login form on the page
+* **Containers/SignIn/SignInPopup**: Displays the login form as the popup
 
 The Login Form feature also includes validation to ensure that the user's credentials are entered correctly and meet any necessary requirements (e.g., password must be at least 6 characters long).
 
